@@ -18,6 +18,7 @@
  h2{font-size:23px}p{margin:10px 0;color:#e5f0ff}a{color:#a2e8ff;text-underline-offset:.23em}
  .btn{display:inline-block;font-weight:700;padding:10px 20px;margin-top:5px;min-width:160px;text-align:center;text-decoration:none;border:1px solid #93deff;border-radius:3px;background:#144677;color:#fff}
  .btn:hover{filter:brightness(1.18)}
+ .btn[aria-disabled]{opacity:.7;cursor:wait}
  .go{color:#151717;border-color:#ffe385;background:linear-gradient(#ffdc65,#ffb51f);box-shadow:0 3px #9a5216}
  .hint{font-size:14px;color:#bdd2ec;margin-bottom:0}footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}#cached{color:#bbf7ee;font-size:14px;text-shadow:0 1px 6px #000}
  @media(max-width:860px){main{margin:auto;width:92%;padding:32px 0}section{padding:20px}body{font-size:15px}img{width:72px;height:72px}header{gap:15px}}
@@ -28,9 +29,10 @@
 <header><img src="assets/icon-192.png" alt=""><div><small>THUNDER WING　/　2.0</small><h1>安装雷霆战翼</h1></div></header>
 <section>
  <h2>iPad</h2>
- <p>用 Safari <a href="./">打开游戏</a>，轻点「分享」→「添加到主屏幕」。如果出现「作为网页 App 打开」，将它开启并点「添加」。首次从图标启动请保持联网，等待游戏资源缓存完成。</p>
- <a class="btn" href="./packages/ThunderWing-iPad.mobileconfig">下载 iPad 描述文件</a>
- <p class="hint">也可使用上方的可移除描述文件，在「设置」中查看并安装。文件未签名，只包含游戏的全屏网页图标，不含证书、网络或设备管理设置。两种方式任选其一。</p>
+ <p>推荐用 Safari <a href="./">打开游戏首页</a>，轻点「分享」→「添加到主屏幕」。如果出现「作为网页 App 打开」，将它开启并点「添加」。首次从新图标启动时请保持联网，等到出现「已缓存，可离线游玩」。</p>
+ <a class="btn" id="profile" aria-disabled="true">正在检查描述文件…</a>
+ <p class="hint" id="profileNote">也可以用描述文件添加图标。若下载入口未就绪，请用上方的主屏幕方式。</p>
+ <p class="hint">此描述文件未签名，仅添加一个可移除的全屏网页图标，不含证书、网络或设备管理设置。两种方式任选其一。</p>
 </section>
 <section>
  <h2>Windows 10 / 11 · 64 位</h2>
