@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "雷霆战翼 · 空地战役",
+  "short_name": "雷霆战翼",
+  "description": "十五关纵向射击战役，击退战机、坦克和步兵小队。",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#030e27",
+  "theme_color": "#030e2a",
+  "icons": [
+    {"src": "assets/icon-192.png","sizes": "192x192","type":"image/png"},
+    {"src": "assets/icon-512.png","sizes": "512x512","type":"image/png"}
+  ]
+}

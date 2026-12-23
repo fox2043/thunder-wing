@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#030e2a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="雷霆战翼">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
+  <style>
+    .groundScore{color:#a8eaff;font-size:.94em}
+    #download{position:absolute;bottom:var(--head);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.55em;font:bold clamp(14px,1.1vw,22px) "Microsoft YaHei",sans-serif;letter-spacing:.05em;text-decoration:none;color:#fff;background:#071a3cb8;border:1px solid #c7deff8a;border-radius:4px;padding:.74em 1.2em;backdrop-filter:blur(9px)}
+    #download:hover{background:#194579}
+    @media(max-width:650px){#download{top:var(--head);bottom:auto;right:calc(var(--edge) + 104px);left:auto;transform:none;border-radius:50%;width:42px;height:42px;padding:0;justify-content:center}#download span{display:none}}
+    @media(max-width:365px){#download{top:calc(var(--head) + 48px);right:var(--edge)}}
+    @media(display-mode:standalone){#download{display:none}}
+  </style>
+  <title>雷霆战翼 · THUNDER WING</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ffc232' d='M4 23L31 1L22 16H37L9 39L18 23Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="src/panels.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+ <symbol id="cup" viewBox="0 0 32 32"><path d="M8 4H24V10C24 17 20 21 16 21S8 17 8 10ZM8 7H3C3 13 5 16 10 16M24 7H29C29 13 27 16 22 16M16 21V26M10 28H22"/><path d="M16 7L17.5 10L21 10.4L18.5 13L19 16L16 14.5L13 16L13.5 13L11 10.4L14.5 10Z" stroke="none" fill="currentColor"/></symbol>
+ <symbol id="audio" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 8C19 10 19 14 16 16M19 5C24 9 24 15 19 19"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 9L22 15M22 9L16 15"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4V9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+ <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9H9V4M15 4V9H20M15 20V15H20M4 15H9V20"/></symbol>
+ <symbol id="help" viewBox="0 0 24 24"><path d="M4 5C7 4 9 4 12 6C15 4 18 4 21 5V19C18 18 15 18 12 20C9 18 7 18 4 19ZM12 6V20"/></symbol>
+ <symbol id="play" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M15 1Q16-1 17 1L19 12L30 20V23L19 20V26L23 29V31L16 30L9 31V29L13 26V20L2 23V20L13 12Z"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M2 2H10V10H2ZM14 2H22V10H14ZM2 14H10V22H2ZM14 14H22V22H14Z"/></symbol>
+ <symbol id="chev" viewBox="0 0 26 24" fill="currentColor" stroke="none"><path opacity=".52" d="M0 2H6L13 12L6 22H0L7 12Z"/><path d="M10 2H16L23 12L16 22H10L17 12Z"/></symbol>
+ <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V3M5 4C10 1 16 7 21 3V14C16 18 10 12 5 15" fill="currentColor"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M5 4H10V20H5ZM14 4H19V20H14Z"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 0L15.6 7.5L24 8.7L18 14.6L19.4 23L12 19L4.6 23L6 14.6L0 8.7L8.4 7.5Z"/></symbol>
+ <symbol id="bolt" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M14 0L2 14H10L7 24L22 9H13L17 0Z"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M10 5L3 12L10 19M4 12H21"/></symbol>
+</svg>
+<div hidden><img id="sky1" src="assets/sky1.png" alt=""><img id="sky2" src="assets/sky2.png" alt=""><img id="sky3" src="assets/sky3.png" alt=""></div>
+<main>
+ <section id="home" aria-label="主菜单">
+  <div id="poster"></div><div class="shade"></div><div id="stars"></div>
+  <div class="record"><svg class="icon"><use href="#cup"/></svg><span>最高得分</span><b id="best">0000000</b></div>
+  <div class="front">
+    <h1><img src="assets/title.svg" alt="雷霆战翼 THUNDER WING"></h1>
+    <nav>
+     <button type="button" class="action primary" data-act="start"><span><svg class="icon"><use href="#play"/></svg><strong id="startLabel">开始游戏</strong><svg class="icon chev"><use href="#chev"/></svg></span></button>
+     <button type="button" class="action" data-act="levels"><span><svg class="icon"><use href="#grid"/></svg><strong>关卡选择</strong><svg class="icon chev"><use href="#chev"/></svg></span></button>
+    </nav>
+  </div>
+  <div class="progress"><div><svg class="icon"><use href="#flag"/></svg>战役进度 <strong><b id="cleared">00</b> / 15</strong></div><div id="segments"></div></div>
+  <button type="button" id="guideBtn" data-act="help"><svg class="icon"><use href="#help"/></svg>飞行手册</button>
+  <a id="download" href="install.html" aria-label="安装游戏" hidden><svg class="icon" viewBox="0 0 24 24"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg><span>安装游戏</span></a>
+ </section>
+ <section id="battle" hidden aria-label="飞行战场">
+   <canvas id="arena"></canvas>
+   <div id="left" class="hud">
+    <div class="eyebrow" id="number"></div><h2 id="stageName"></h2>
+    <div class="thin"><i id="dist"></i></div>
+    <div class="legend" id="wave"></div>
+    <div class="hudscore"><label>得分</label><b id="score"></b><span id="combo"></span></div>
+    <div class="status"><label>装甲</label><div id="hp"></div></div>
+    <div class="status"><label>火力</label><div id="power"></div><b id="rage"></b></div>
+   </div>
+   <div id="right" class="hud">
+     <div id="keyhelp"><div><kbd>WASD</kbd> 移动</div><div><kbd>Shift</kbd> 慢速移动</div><div><kbd>Esc</kbd> 暂停</div></div>
+     <button type="button" data-act="bomb" id="pulse" aria-label="释放雷霆脉冲"><svg class="icon"><use href="#bolt"/></svg><b id="bombs">2</b></button>
+     <div class="pulseText">雷霆脉冲<kbd>空格</kbd></div>
+   </div>
+   <button type="button" aria-label="暂停" title="暂停 (Esc)" data-act="pause" class="round" id="pauseBtn"><svg class="icon"><use href="#pause"/></svg></button>
+ </section>
+ <div class="tools">
+   <button type="button" class="round" data-act="audio" id="soundBtn" title="关闭声音" aria-label="关闭声音"><svg class="icon"><use href="#audio"/></svg></button>
+   <button type="button" class="round" data-act="full" id="fullBtn" title="全屏" aria-label="全屏"><svg class="icon"><use href="#expand"/></svg></button>
+ </div>
+ <div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+ <div id="toast" role="status"></div>
+</main>
+<script src="src/campaign.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/sky.js"></script>
+<script src="src/craft.js"></script>
+<script src="src/ground.js"></script>
+<script src="src/view.js"></script>
+<script src="src/app.js"></script>
+<script src="src/web.js"></script>
+</body>
+</html>

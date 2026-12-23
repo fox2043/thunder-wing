@@ -1,0 +1,35 @@
+<svg viewBox="0 0 578 184" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+ <linearGradient id="metal" x2="0" y2="1">
+  <stop stop-color="#fff"/><stop offset=".41" stop-color="#fff"/><stop offset=".57" stop-color="#DAEDFF"/><stop offset=".58" stop-color="#A9CDFF"/><stop offset=".85" stop-color="#F5FBFF"/><stop offset="1" stop-color="#DDEEFF"/>
+ </linearGradient>
+ <linearGradient id="bolt" x2="0" y2="1">
+  <stop stop-color="#fff7a9"/><stop offset=".46" stop-color="#ffce32"/><stop offset="1" stop-color="#ff7311"/>
+ </linearGradient>
+ <linearGradient id="edge" x2="0" y2="1">
+  <stop stop-color="#1a3663"/><stop offset=".52" stop-color="#2582ce"/><stop offset="1" stop-color="#084497"/>
+ </linearGradient>
+ <path id="rain" d="M0 0H111L104 11H62V15H110V39L96 45V25H62V50H46V25H14V41L0 46V15H46V11H6ZM18 29H42V37H18ZM18 41H42V49H18ZM66 29H92V37H66ZM66 41H92V49H66Z"/>
+ <g id="name" transform="translate(57 22) skewX(-13)" fill-rule="evenodd">
+  <use xlink:href="#rain"/>
+  <path d="M3 53H106V100L99 108H3ZM20 64V75H46V64ZM62 64V75H89V64ZM20 86V96H46V86ZM62 86V96H89V86Z"/>
+  <g transform="translate(118)"><use xlink:href="#rain"/>
+  <path d="M0 54H39L32 73H38L29 91L41 96H115L105 108H36L20 102L13 108H-7L9 95L1 80H15L19 85L22 80H10L18 65H0ZM45 57L102 52V62L82 64V68H109L104 78H82V82H106L102 92H38L42 82H65V78H41L45 68H65V65L45 67Z"/></g>
+  <g transform="translate(259)">
+  <path d="M13 0H31V13H52V29H31V42H53V101L46 108H-2V42H13ZM14 58V92H36V58ZM55 0H73L75 31L109 26V42L76 47L79 65L89 52H109L86 81L94 91L110 80V100L99 108H88L75 94L63 108H44L67 80L60 49L52 50L50 34L58 33ZM80 1H95L108 20L90 23Z"/></g>
+  <g transform="translate(375)">
+  <path d="M0 0H53V33H33L32 28L1 34V25L18 21L2 17V11H24L37 16V9H5ZM57 0H110V33H90L89 28L59 34V25L76 21L60 17V11H81L94 16V9H62ZM5 37H105V71H5ZM21 45V50H47V45ZM63 45V50H89V45ZM21 58V63H47V58ZM63 58V63H89V58ZM-1 77H21V73H38V77H72V73H89V77H111L106 85H89V89H115L109 98H88L109 108H81L63 98H45L28 108H-2L21 98H-5L0 89H21V85H-1ZM38 85V89H72V85Z"/></g>
+ </g>
+ <path id="lightning" d="M343 0L269 64H304L202 154L254 82H219Z"/>
+</defs>
+<use xlink:href="#name" transform="translate(0 8)" fill="#031438" stroke="#031438" stroke-width="8"/>
+<use xlink:href="#name" transform="translate(0 5)" fill="url(#edge)" stroke="#4ea5ff" stroke-width="2"/>
+<use xlink:href="#name" transform="translate(0 2)" fill="#3767a6" stroke="#072350" stroke-width="4"/>
+<use xlink:href="#name" fill="url(#metal)" stroke="#fff" stroke-width="1"/>
+<use xlink:href="#lightning" transform="translate(0 3)" fill="#cb5609" stroke="#041840" stroke-width="5"/>
+<use xlink:href="#lightning" fill="url(#bolt)" stroke="#fff5ae" stroke-width="1"/>
+<g transform="translate(15 151) skewX(-15)">
+ <path fill="#ffc53a" d="M0 11L69 5V18ZM73 5H81V18H73ZM85 5H93V18H85ZM415 5H423V18H415ZM427 5H435V18H427ZM439 5L508 11L439 18Z"/>
+ <text x="256" y="20" font-family="Arial, sans-serif" font-size="23" font-weight="1000" letter-spacing="6" stroke="white" stroke-width=".6" text-anchor="middle" textLength="296" lengthAdjust="spacingAndGlyphs" fill="white">THUNDER WING</text>
+</g>
+</svg>
